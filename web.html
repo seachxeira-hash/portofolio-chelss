@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Chelsea Aura Salsabila</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Portofolio<span>Ku</span></div>
+        <ul class="nav-links">
+            <li><a href="javascript:void(0)" onclick="showPage('home')" class="active">Beranda</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('profile')">Profil</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('skills')" class="active">Skill</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('hobbies')">Hobi</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('experience')">Pengalaman</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Portofolio <span>Mahasiswa</span></h1>
+                <h2>Chelsea Aura Salsabila</h2>
+                <p class="prodi">D4 Teknik Pengolahan Limbah</p>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Surabaya, Jawa Timur</p>
+                <button class="btn-primary" onclick="showPage('profile')">
+                    <i class="fas fa-user"></i> Lihat Profil
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <img src="img/foto-chelsea.jpg" alt="Foto Chelsea" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profile" class="page">
+        <div class="container">
+            <h1 class="section-title">Tentang <span>Saya</span></h1>
+            
+            <div class="profile-grid">
+                <div class="profile-card main-info">
+                    <div class="card-header">
+                        <i class="fas fa-id-card"></i>
+                        <h3>Informasi Pribadi</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="info-item">
+                            <label><i class="fas fa-user"></i> Nama Lengkap</label>
+                            <span>Chelsea Aura Salsabila</span>
+                        </div>
+                        <div class="info-item">
+                            <label><i class="fas fa-graduation-cap"></i> Program Studi</label>
+                            <span>D4 Teknik Pengolahan Limbah</span>
+                        </div>
+                        <div class="info-item">
+                            <label><i class="fas fa-home"></i> Asal</label>
+                            <span>Surabaya, Jawa Timur</span>
+                        </div>
+                        <div class="info-item">
+                            <label><i class="fas fa-heart"></i> Minat</label>
+                            <span>Kreativitas & Lingkungan hidup</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card menu-card">
+                    <div class="menu-item" onclick="showPage('skills')">
+                        <div class="icon-box skills"><i class="fas fa-code"></i></div>
+                        <h3>Skill</h3>
+                        <p>Keterampilan teknis & tools pendukung</p>
+                    </div>
+                    <div class="menu-item" onclick="showPage('hobbies')">
+                        <div class="icon-box hobbies"><i class="fas fa-palette"></i></div>
+                        <h3>Hobi</h3>
+                        <p>Aktivitas kreatif dan eksplorasi waktu luang</p>
+                    </div>
+                    <div class="menu-item" onclick="showPage('experience')">
+                        <div class="icon-box experience"><i class="fas fa-briefcase"></i></div>
+                        <h3>Pengalaman</h3>
+                        <p>Rekam jejak organisasi dan kepemimpinan</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; margin-top: 30px;">
+                <button class="btn-primary" onclick="showPage('skills')">
+                    Lihat Skill Saya <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="page">
+        <div class="container">
+            <h1 class="section-title">Keterampilan <span>Saya</span></h1>
+            <p class="section-subtitle">Kombinasi keahlian teknis, analisis data, dan desain kreatif</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Ibis Paint</h3>
+                    <p>Pembuatan ilustrasi digital, seni visual, dan pengelolaan aset grafis secara kreatif.</p>
+                    <div class="skill-level"><div class="level-bar" style="--level: 75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <h3>Canva</h3>
+                    <p>Penyusunan desain presentasi, poster, feeds media sosial, dan kebutuhan visual organisasi.</p>
+                    <div class="skill-level"><div class="level-bar" style="--level: 70%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+                    <h3>Microsoft Excel</h3>
+                    <p>Pengolahan data, penggunaan rumus logika, grafik analitis, serta manajemen data perkuliahan.</p>
+                    <div class="skill-level"><div class="level-bar" style="--level: 90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-file-word"></i></div>
+                    <h3>Microsoft Office</h3>
+                    <p>Penyusunan dokumen formal, pembuatan laporan praktikum perkuliahan, dan manajemen administrasi.</p>
+                    <div class="skill-level"><div class="level-bar" style="--level: 88%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Dasar Pemrograman C++</h3>
+                    <p>Pemahaman logika pemrograman dasar, algoritma berpikir, serta pemecahan masalah teknis.</p>
+                    <div class="skill-level"><div class="level-bar" style="--level: 35%"></div></div>
+                </div>
+            </div>
+
+            <div style="text-align: right; margin-top: 30px;">
+                <button class="btn-primary" onclick="showPage('hobbies')">
+                    Lihat Hobi Saya <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="page">
+        <div class="container">
+            <h1 class="section-title">Hobi & <span>Aktivitas</span></h1>
+            <p class="section-subtitle">Eksplorasi kreativitas dan media penyaluran ide di luar jam kuliah</p>
+            
+            <div class="hobbies-grid">
+                <div class="hobby-card clickable-card" onclick="toggleHobbyImage()">
+                    <div class="hobby-icon"><i class="fas fa-hands"></i></div>
+                    <div class="hobby-detail">
+                        <h3>Kerajinan Tangan (DIY)</h3>
+                        <p>Mengasah ketelatenan dengan membuat ragam kreasi unik bermedium clay, anyaman, dan dekorasi estetik buatan sendiri.</p>
+                        <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/hobi-diy.jpg" alt="Hasil Karya DIY" class="hobby-inside-img">
+                             <img src="img/hobi-diy (2).jpg" alt="Hasil Karya DIY" class="hobby-inside-img">
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-mountain"></i></div>
+                    <div class="hobby-detail">
+                        <h3>Mendaki</h3>
+                        <p>Mendaki, berkegiatan fisik, dan menjelajahi alam.</p>
+                        <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/hobi-mendaki.jpg" alt="Hobi Mendaki" class="hobby-inside-img">
+                             <img src="img/hobi-mendaki (2).jpg" alt="Hobi Mendaki" class="hobby-inside-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-scissors"></i></div>
+                    <div class="hobby-detail">
+                        <h3>Menjahit Baju</h3>
+                        <p>Mempelajari teknik pola, memotong kain, mendesain, serta memodifikasi pakaian secara mandiri dengan rapi.</p>
+                        <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/hobi-busana.jpg" alt="Hobi Menjahit" class="hobby-inside-img">
+                             <img src="img/hobi-busana (2).jpg" alt="Hobi Menjahit" class="hobby-inside-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-palette"></i></div>
+                    <div class="hobby-detail">
+                        <h3>Melukis & Menggambar</h3>
+                        <p>Menuangkan imajinasi dan ekspresi diri melalui goresan kuas, eksplorasi warna, serta pembuatan karya seni rupa.</p>
+                        <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/hobi-gambar (4).jpg" alt="Hobi Gambar" class="hobby-inside-img">
+                             <img src="img/hobi-gambar (6).jpg" alt="Hobi Gambar" class="hobby-inside-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon"><i class="fas fa-book-open"></i></div>
+                    <div class="hobby-detail">
+                        <h3>Membaca Novel</h3>
+                        <p>Menjelajahi dunia fiksi lewat buku bacaan guna melatih konsentrasi, menambah diksi kalimat, dan memperluas sudut pandang.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; margin-top: 30px;">
+                <button class="btn-primary" onclick="showPage('experience')">
+                    Lihat Pengalaman Saya <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="page">
+        <div class="container">
+            <h1 class="section-title">Pengalaman <span>& Organisasi</span></h1>
+            <p class="section-subtitle">Perjalanan kepemimpinan, manajemen tim, dan kontribusi nyata saya</p>
+            
+            <div class="timeline">
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <span class="year">Jenjang Perkuliahan</span>
+                        <span class="badge">Sekarang</span>
+                    </div>
+                    <h3>Sekretaris Departemen PSDM</h3>
+                    <h4>Himatekpl (Himpunan Mahasiswa Teknik Pengolahan Limbah)</h4>
+                    <p>Bertanggung jawab penuh atas pengelolaan administrasi departemen, pengarsipan dokumen penting organisasi, serta mendukung program pengembangan kapasitas sumber daya manusia di tingkat himpunan.</p>
+                    <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/pengalaman-psdm (1).jpg" alt="Pengalaman PSDM" class="hobby-inside-img">
+                             <img src="img/pengalaman-psdm (2).jpg" alt="Pengalaman PSDM" class="hobby-inside-img">
+                        </div>
+                </div>
+
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <span class="year">Masa SMA (Tingkat Cabang)</span>
+                    </div>
+                    <h3>Ketua Bidang Diklat Organisasi</h3>
+                    <h4>Hizbul Wathan Tingkat Cabang</h4>
+                    <p>Merancang susunan materi pelatihan, mengkoordinasikan agenda diklat kepanduan, serta memimpin pembentukan karakter kader organisasi yang disiplin dan tangguh.</p>
+                 <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/pengalaman-hw (2).JPG" alt="Pengalaman Hizbul Wathan" class="hobby-inside-img">
+                             <img src="img/pengalaman-hw (3).JPG" alt="Pengalaman Hizbul Wathan" class="hobby-inside-img">
+                        </div>
+                </div>
+
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <span class="year">Masa SMA (Tahun Kedua)</span>
+                    </div>
+                    <h3>Ketua Dewan Ambalan Putri (Pradana Putri)</h3>
+                    <h4>Ekstrakurikuler Pramuka SMA</h4>
+                    <p>Memegang tampuk kepemimpinan tertinggi dewan ambalan putri, mengambil keputusan strategis, menyusun program kerja tahunan, serta mengawasi pelaksanaan seluruh kegiatan pramuka penegak.</p>
+                <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/pengalaman-pramuka (1).jpg" alt="Pengalaman Pramuka" class="hobby-inside-img">
+                        </div>
+                </div>
+
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <span class="year">Masa SMA (Tahun Pertama)</span>
+                    </div>
+                    <h3>Ketua Bidang Teknis Kepramukaan</h3>
+                    <h4>Ekstrakurikuler Pramuka SMA</h4>
+                    <p>Bertugas menyusun teknis operasional di lapangan, mematangkan manajemen perkemahan, serta memberikan materi keahlian lapangan survival skills kepada seluruh anggota.</p>
+               <span class="click-hint"><i class="fas fa-camera"></i> Klik untuk lihat foto karya</span>
+                        
+                        <div id="diy-image-container" class="hobby-img-container">
+                            <img src="img/pengalaman-pramuka (2).JPG" alt="Pengalaman Pramuka" class="hobby-inside-img">
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <button class="btn-primary" onclick="showPage('home')" style="background-color: #333;">
+                    <i class="fas fa-home" style="margin-right: 8px;"></i> Kembali ke Beranda
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
